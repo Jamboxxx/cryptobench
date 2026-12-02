@@ -1,0 +1,16 @@
+Python: 3.12.3
+cryptography: 50.0.2
+OpenSSL used by cryptography: OpenSSL 4.0.3 29 Sep 2026
+Operating system: Linux-6.8.0-151-generic-x86_64-with-glibc2.39
+Architecture: x86_64
+Processor (may be blank): x86_64
+Logical CPUs visible to Python: 12
+
+Record CPU model, physical core count, RAM and power mode manually.
+Describe the second environment, including VM hypervisor, cores and RAM if used.
+
+CPU model: 13th Gen Intel Core i7-1355U
+Physical cores: 10
+RAM: 16 GB (15 GiB usable)
+Power: plugged into mains; ACAD online=1 verified before and after the benchmark
+Run date: 2026-12-02 (Europe/Dublin)

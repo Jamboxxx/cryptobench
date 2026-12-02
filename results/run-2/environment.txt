@@ -1,0 +1,10 @@
+Python: 3.12.3
+cryptography: 50.0.2
+OpenSSL used by cryptography: OpenSSL 4.0.3 29 Sep 2026
+Operating system: Windows-11-10.0.26200-SP0
+Architecture: AMD64
+Processor (may be blank): Intel64 Family 6 Model 165 Stepping 3, GenuineIntel
+Logical CPUs visible to Python: 12
+
+Record CPU model, physical core count, RAM and power mode manually.
+Describe the second environment, including VM hypervisor, cores and RAM if used.
